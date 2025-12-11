@@ -1,0 +1,5 @@
+Hoy en clase vimos Rust y sistemas operativos.
+Rust es seguro con la memoria y la concurrencia.
+También vimos memoria virtual y procesos.
+La tarea es implementar un programa en Rust.
+A algunos no les gusta Rust, pero es interesante.
